@@ -1,20 +1,14 @@
 # TBK Mini ZMK
 
-Firmware ZMK do teclado **TBK Mini** (Bastard Keyboards, 42 teclas: 3x6 + 3 polegares por lado), com a matriz do **Corne**: mesmos pinos, fileiras, colunas e ordem de teclas. Feito para controladoras nice!nano v2 e compatíveis (SuperMini nRF52840).
+Firmware ZMK do teclado **TBK Mini** (Bastard Keyboards, 42 teclas: 3x6 + 3 polegares por lado), com a matriz do **Corne**. Feito para controladoras nice!nano v2 e compatíveis (SuperMini nRF52840).
 
 ![Desenho das teclas](docs/layout.svg)
 
 ## Fiação
 
-| | Pinos (nomes do Pro Micro) |
-|---|---|
-| Fileiras 1, 2, 3 e polegares | D4, D5, D6, D7 |
-| Colunas, da externa para a interna | D21, D20, D19, D18, D15, D14 |
-| OLED (SDA, SCL) | D2, D3 |
+A fiação é a mesma do Corne, com o OLED em D2 (SDA) e D3 (SCL).
 
-Os diodos conduzem da coluna para a fileira. Os três polegares usam as três colunas internas (D18, D15, D14), da tecla externa para a interna.
-
-As placas flexíveis originais da Bastard Keyboards usam outros pinos e outra coluna em um dos polegares. Este firmware é para o TBK Mini ligado como um Corne.
+As placas flexíveis originais da Bastard Keyboards têm outra ligação. Este firmware é para o TBK Mini ligado como um Corne.
 
 ## Gravar
 
