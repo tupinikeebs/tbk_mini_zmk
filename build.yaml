@@ -1,0 +1,17 @@
+# TBK Mini on the Corne matrix. ZMK is pinned to v0.3 (config/west.yml), where the
+# board is called nice_nano_v2. The left half is the one connected to the computer,
+# so ZMK Studio runs there.
+---
+include:
+  - board: nice_nano_v2
+    shield: corne_left tbk_mini
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    artifact-name: tbk_mini_left
+  - board: nice_nano_v2
+    shield: corne_right tbk_mini
+    artifact-name: tbk_mini_right
+  # Flash to both halves to clear old pairing data.
+  - board: nice_nano_v2
+    shield: settings_reset
+    artifact-name: settings_reset

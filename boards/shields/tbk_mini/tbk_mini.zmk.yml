@@ -1,0 +1,6 @@
+file_format: "1"
+id: tbk_mini
+name: TBK Mini layout on the Corne matrix
+type: shield
+url: https://github.com/tupinikeebs/tbk_mini_zmk
+requires: [pro_micro]

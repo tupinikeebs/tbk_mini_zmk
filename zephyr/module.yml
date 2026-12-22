@@ -1,0 +1,4 @@
+# Lets the build find boards/shields/tbk_mini.
+build:
+  settings:
+    board_root: .

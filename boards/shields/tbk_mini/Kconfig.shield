@@ -1,0 +1,2 @@
+config SHIELD_TBK_MINI
+    def_bool $(shields_list_contains,tbk_mini)

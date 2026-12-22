@@ -1,0 +1,66 @@
+/*
+ * TBK Mini drawing on the Corne matrix: same pins, diodes and key order as a Corne.
+ * Written by tools/gen_layout.py; config/info.json is the Keymap Editor's copy.
+ */
+
+/ {
+    chosen {
+        zmk,physical-layout = &tbk_mini_layout;
+    };
+
+    tbk_mini_layout: tbk_mini_layout {
+        compatible = "zmk,physical-layout";
+        display-name = "TBK Mini";
+        transform = <&default_transform>;
+
+        keys  //                     w   h    x   y     rot   rx  ry
+            = <&key_physical_attrs 100 100    0  91       0    0   0>
+            , <&key_physical_attrs 100 100  100  91       0    0   0>
+            , <&key_physical_attrs 100 100  200  32       0    0   0>
+            , <&key_physical_attrs 100 100  300   0       0    0   0>
+            , <&key_physical_attrs 100 100  400  21       0    0   0>
+            , <&key_physical_attrs 100 100  500  21       0    0   0>
+            , <&key_physical_attrs 100 100 1100  21       0    0   0>
+            , <&key_physical_attrs 100 100 1200  21       0    0   0>
+            , <&key_physical_attrs 100 100 1300   0       0    0   0>
+            , <&key_physical_attrs 100 100 1400  32       0    0   0>
+            , <&key_physical_attrs 100 100 1500  91       0    0   0>
+            , <&key_physical_attrs 100 100 1600  91       0    0   0>
+            , <&key_physical_attrs 100 100    0 191       0    0   0>
+            , <&key_physical_attrs 100 100  100 191       0    0   0>
+            , <&key_physical_attrs 100 100  200 132       0    0   0>
+            , <&key_physical_attrs 100 100  300 100       0    0   0>
+            , <&key_physical_attrs 100 100  400 121       0    0   0>
+            , <&key_physical_attrs 100 100  500 121       0    0   0>
+            , <&key_physical_attrs 100 100 1100 121       0    0   0>
+            , <&key_physical_attrs 100 100 1200 121       0    0   0>
+            , <&key_physical_attrs 100 100 1300 100       0    0   0>
+            , <&key_physical_attrs 100 100 1400 132       0    0   0>
+            , <&key_physical_attrs 100 100 1500 191       0    0   0>
+            , <&key_physical_attrs 100 100 1600 191       0    0   0>
+            , <&key_physical_attrs 100 100    0 291       0    0   0>
+            , <&key_physical_attrs 100 100  100 291       0    0   0>
+            , <&key_physical_attrs 100 100  200 232       0    0   0>
+            , <&key_physical_attrs 100 100  300 200       0    0   0>
+            , <&key_physical_attrs 100 100  400 221       0    0   0>
+            , <&key_physical_attrs 100 100  500 221       0    0   0>
+            , <&key_physical_attrs 100 100 1100 221       0    0   0>
+            , <&key_physical_attrs 100 100 1200 221       0    0   0>
+            , <&key_physical_attrs 100 100 1300 200       0    0   0>
+            , <&key_physical_attrs 100 100 1400 232       0    0   0>
+            , <&key_physical_attrs 100 100 1500 291       0    0   0>
+            , <&key_physical_attrs 100 100 1600 291       0    0   0>
+            , <&key_physical_attrs 100 100  500 332       0    0   0>
+            , <&key_physical_attrs 100 100  602 341      10  652 391>
+            , <&key_physical_attrs 100 100  716 368      20  766 418>
+            , <&key_physical_attrs 100 100  884 368   (-20)  934 418>
+            , <&key_physical_attrs 100 100  998 341   (-10) 1048 391>
+            , <&key_physical_attrs 100 100 1100 332       0    0   0>
+            ;
+    };
+};
+
+/* Remove the Corne drawings, so the TBK Mini is the only one on offer. */
+/delete-node/ &layouts_foostan_corne_position_map;
+/delete-node/ &foostan_corne_6col_layout;
+/delete-node/ &foostan_corne_5col_layout;
